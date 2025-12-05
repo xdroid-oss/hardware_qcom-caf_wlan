@@ -62,7 +62,7 @@ static u16 sda_get_service_info_offset(const u8 *buf, size_t buf_len, u8 window)
     }
 
     if (buf_len < (NAN_SD_ATTR_SERVICE_ID_LEN + 3)) {
-        ALOGE("SDA buffer too short %d", buf_len);
+ALOGE("SDA buffer too short %zu", buf_len);
         return offset;
     }
     buf += NAN_SD_ATTR_SERVICE_ID_LEN + 2;

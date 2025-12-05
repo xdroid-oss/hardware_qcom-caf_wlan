@@ -47,6 +47,7 @@ cc_library_static {
         "-DCONFIG_P2P",
         "-Wall",
         "-Werror",
+        "-Wno-format",
     ],
     srcs: [
         "driver_cmd_nl80211.c",
